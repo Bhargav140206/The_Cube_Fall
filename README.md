@@ -1,28 +1,40 @@
-# The Cube Fall
+# Descent
 
-2D Survival / Endless Runner • Unity • C#
+A 2D endless dropper for Android, made in Unity 6.7 (6000.7).
+You fall down the screen, land on rising platforms, and stay away from the spikes at the top and the drop at the bottom.
 
-Game Overview
+This replaces the older game in this repo, The Cube Fall. That version is still in the Git history.
 
-A challenging endless runner where the player survives falling obstacles while difficulty increases over time. The project developed my understanding of game balancing, gameplay flow and performance optimization.
+## Open the project
 
-Core Gameplay Loop
+1. Install Unity 6000.7 with Android Build Support from Unity Hub.
+2. In Unity Hub, click **Add** and pick this folder.
+3. Open `Assets/Scenes/MainMenu.unity` and press Play.
+4. In the Game view, pick a portrait size such as 720x1280.
 
-Move → React → Avoid Falling Obstacles → Survive Longer → Difficulty Increases
+## Controls
 
-Game Development
-Designed increasing difficulty as the main source of challenge.
-Focused on survival, pacing and player reaction.
-Considered the balance between challenge and fairness.
-Programming / Implementation
-Developed difficulty progression.
-Built responsive movement controls.
-Implemented obstacle and survival systems.
-Worked on performance optimization and scene/restart flow.
-Development Challenge
+- Phone: hold the left or right half of the screen to move. Double tap, or press the button, to use your scorestreak.
+- Computer: arrow keys or A and D to move. Double click for the scorestreak.
 
-How can difficulty increase over time without making the experience feel unfair or overwhelming?
+## Where things are
 
-What I Learned
+| Folder | What is in it |
+| --- | --- |
+| `Assets/Scenes` | Main menu and the three levels |
+| `Assets/Prefabs` | Player, HUD, and every platform |
+| `Assets/Scripts/Core` | Level rules, saved settings, camera |
+| `Assets/Scripts/Player` | Movement and input |
+| `Assets/Scripts/Platforms` | One script per special platform |
+| `Assets/Scripts/UI` | Main menu, score, pause menu |
+| `Assets/Art`, `Assets/Sounds` | Pictures and audio |
 
-Difficulty progression, pacing, balancing and the relationship between technical performance and player experience.
+To change difficulty, open a level scene, click the **Level** object, and edit **Stages** in the Inspector. No code needed.
+
+## Size guide
+
+100 pixels in the old Godot project = 1 unit here.
+
+## Credits
+
+`BG Music.mp3` is [Upbeat Sci-Fi Intro](https://opengameart.org/content/upbeat-sci-fi-intro), under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
